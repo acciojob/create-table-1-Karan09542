@@ -9,3 +9,4 @@ function insert_Row() {
   tr.append(col1, col2)
   table.prepend(tr);
 }
+
