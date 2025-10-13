@@ -1,8 +1,6 @@
 function insert_Row() {
     //Write your code here
   const table = document.getElementById("sampleTable");
-	const trs = document.querySelectorAll("#sampleTable tr")
-  Array.from(table.children).length === 3 && table.lastElementChild.remove()
 	
   const tr = document.createElement("tr");
   const col1 = document.createElement("td");
